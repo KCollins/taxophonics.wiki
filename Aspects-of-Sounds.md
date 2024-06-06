@@ -13,6 +13,13 @@ Ways to organize space sounds:
 * heliospheric region
 * transmission medium
 
+Things that can happen to sounds:
+* clipping (hard and soft)
+* fading in/out
+* normalizing
+* cleaning/filtering
+* digital, analog distortion
+
 There are datasets of sounds available, which we could connect to: https://www.kaggle.com/datasets?search=sound
 
 Vibes:
