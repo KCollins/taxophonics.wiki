@@ -4,6 +4,7 @@ Here is a list of fields to include in our taxonomy. More fields may be added in
 * Recording of naturally occurring version
 * Physical examples/analogues - these may include mechanical systems, electronic systems, synthesizer modules or physical modeling synthesis engines, musical instruments, etc.
 * Equations defining the sound
+* python code to generate the sound
 * Examples of musical pieces using the sound
 * Other catalog entries that sound similar (e.g., a sawtooth wave might sound "almost like" a triangle wave)
 * Is it generally noise? information? both? Neither?
@@ -13,3 +14,6 @@ Ways to organize space sounds:
 * transmission medium
 
 There are datasets of sounds available, which we could connect to: https://www.kaggle.com/datasets?search=sound
+
+Vibes:
+wind, hiss, rumble, underwater, hollow, whoosh, thunder, whip
