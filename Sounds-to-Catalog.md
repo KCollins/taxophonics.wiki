@@ -4,7 +4,7 @@ Here's a list of sounds we can use to populate our catalog:
 - [ ] Musical instruments
 - [ ] Engine noises
 - [ ] Examples from the CDAWeb "About" Page
-- [ ] Synthesizer plugins
+- [ ] Synthesizer plugins, wave tables
 - [ ] Spacecraft-induced noise
 - [ ] VLF noises: whistlers, dawn chorus, sferics
 - [ ] Ham radio digital modes
