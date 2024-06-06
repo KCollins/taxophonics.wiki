@@ -6,3 +6,8 @@ Here is a list of fields to include in our taxonomy. More fields may be added in
 * Equations defining the sound
 * Examples of musical pieces using the sound
 * Other catalog entries that sound similar (e.g., a sawtooth wave might sound "almost like" a triangle wave)
+* Is it generally noise? information? both? Neither?
+
+Ways to organize space sounds:
+* heliospheric region
+* transmission medium
