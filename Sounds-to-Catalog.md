@@ -1,0 +1,12 @@
+Here's a list of sounds we can use to populate our catalog:
+- [ ] Sine, square and triangle waves
+- [ ] Noise colors
+- [ ] Musical instruments
+- [ ] Engine noises
+- [ ] Examples from the CDAWeb "About" Page
+- [ ] Synthesizer plugins
+- [ ] Spacecraft-induced noise
+- [ ] VLF noises: whistlers, dawn chorus, sferics
+- [ ] Ham radio digital modes
+- [ ] Lynn Wilson WIND review paper
+- [ ] radar chirps
