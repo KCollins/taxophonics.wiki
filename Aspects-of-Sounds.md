@@ -11,3 +11,5 @@ Here is a list of fields to include in our taxonomy. More fields may be added in
 Ways to organize space sounds:
 * heliospheric region
 * transmission medium
+
+There are datasets of sounds available, which we could connect to: https://www.kaggle.com/datasets?search=sound
